@@ -1,3 +1,45 @@
+<!-- TRUTHLENS-PROFESSIONAL-HEADER -->
+
+<div align="center">
+
+# 🛡️ TruthLens AI
+
+### Explainable AI-Powered Review Intelligence Platform
+
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-Vector%20Search-2563EB?style=for-the-badge)
+
+![Version](https://img.shields.io/badge/Version-1.1-blue)
+![Verification](https://img.shields.io/badge/Verification%20Checks-37%2F37-success)
+![Status](https://img.shields.io/badge/Release-Source%20Code-orange)
+
+**Machine Learning · Deep Learning · NLP · Explainable AI**
+
+</div>
+
+---
+
+## Project Highlights
+
+| Metric | Result |
+|---|---:|
+| Linear SVM benchmark accuracy | 89.69% |
+| DistilBERT benchmark accuracy | 88.44% |
+| Indexed hotel reviews | 1,596 |
+| Semantic review clusters | 33 |
+| Embedding dimensions | 384 |
+| Successful verification checks | 37/37 |
+
+Benchmark accuracy does not establish real-world fraud
+detection performance. Model predictions are not proof
+of deception.
+
+---
+
 > **Repository status: Source-code release**
 >
 > This repository contains application source code,
@@ -14,9 +56,6 @@
 > Public cloud deployment remains pending.
 
 
-# TruthLens AI
-
-### Explainable AI-Powered Review Intelligence Platform
 
 TruthLens AI is an end-to-end AI/ML application designed
 to identify potentially deceptive linguistic patterns in
