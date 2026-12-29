@@ -388,3 +388,61 @@ Full results and limitations:
 
 Public deployment and dataset licensing review
 remain pending.
+
+
+<!-- APPLICATION-PREVIEW-START -->
+
+## Application Preview
+
+The following screenshots demonstrate TruthLens AI v1.1
+running in its local Streamlit environment.
+
+### Overview Dashboard
+
+System capabilities and benchmark performance.
+
+![Overview Dashboard](screenshots/01_dashboard.png)
+
+### Review Intelligence Analyzer
+
+Interactive review analysis using a synthetic example.
+
+![Review Intelligence Analyzer](screenshots/02_review_analyzer.png)
+
+### AI Assessment and Reliability Guard
+
+Dual-model predictions with uncertainty handling.
+
+![AI Assessment and Reliability Guard](screenshots/03_ai_assessment.png)
+
+### Explainable AI
+
+Positive and negative SVM feature contributions.
+
+![Explainable AI](screenshots/04_explainable_ai.png)
+
+### Semantic Similarity Search
+
+FAISS retrieval results. Dataset text, labels and hotel identifiers are redacted.
+
+![Semantic Similarity Search](screenshots/05_semantic_search.png)
+
+### Model Performance Analytics
+
+Accuracy and Macro F1 comparison of both classifiers.
+
+![Model Performance Analytics](screenshots/06_model_analytics.png)
+
+### About TruthLens AI
+
+Project developer, technology stack and objective.
+
+![About TruthLens AI](screenshots/07_about.png)
+
+
+> These screenshots demonstrate application functionality,
+> not verified real-world fraud detection performance.
+> Public deployment remains pending artifact distribution review.
+
+<!-- APPLICATION-PREVIEW-END -->
+
