@@ -1,0 +1,81 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary files and logs
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Backup files
+app_backup*.py
+
+# Large model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Testing cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated exports
+similar_reviews*.csv
+
+# Downloaded model cache
+.model_cache/
+
+# Local source backups
+backups/
+
+
+# Restricted or externally hosted artifacts
+models/
+vector_database/
+assets/
+*.joblib
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npy
+*.npz
+*.index
+*.parquet
+*.pkl
+*.csv
+*.graphml
+
+# Credentials
+secrets.toml
+credentials.json
+token.txt
+*.pem
+*.key
+
+# Local backups and model caches
+backups/
+.model_cache/
